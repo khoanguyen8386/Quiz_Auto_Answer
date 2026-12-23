@@ -35,20 +35,19 @@
 
 ## 🎬 Demo
 
-<!-- Replace this placeholder with a screenshot or GIF in docs/demo.gif once recorded -->
-> **Demo preview coming soon.** You can drop a screen recording at `docs/demo.gif` and embed it here:
->
-> ```markdown
-> ![Demo](./docs/demo.gif)
-> ```
+Quick demo run: **5/5** attempted questions answered correctly (the test had 24 total questions; 5 were answered in 2m 53s to demonstrate speed and accuracy).
 
-### Typical Output Format
+![Demo GIF](./docs/demo.gif)
 
-The model is prompted to return a concise, single-line response inside the floating pill:
+### Screenshots
 
-```text
-B | O(n log n)
-```
+| Question 1 — `A \| TT chỉ cần vừa đủ không thừa không thiếu` | Question 2 — `B \| Đúng` |
+| :---: | :---: |
+| ![Question 1](./docs/demo-q1.png) | ![Question 2](./docs/demo-q2.png) |
+
+| Question 3 — `C \| TPS` | Result — `5/5` Attempted Questions Correct |
+| :---: | :---: |
+| ![Question 3](./docs/demo-q3.png) | ![Result](./docs/demo-result.png) |
 
 ---
 
@@ -95,6 +94,12 @@ flowchart LR
 
 ```text
 Quiz_Auto_Answer/
+├── docs/                 # Demo GIF and screenshots
+│   ├── demo.gif
+│   ├── demo-q1.png
+│   ├── demo-q2.png
+│   ├── demo-q3.png
+│   └── demo-result.png
 ├── manifest.json         # Chrome Extension Manifest V3 configuration
 ├── preload_main.js       # MAIN world script (runs at document_start)
 ├── content_isolated.js   # ISOLATED world script (UI widget + DOM scraper)
@@ -164,8 +169,8 @@ self.APP_CONFIG = {
 - [x] Viewport-centered question & option extraction
 - [x] Gemini multimodal & text-only service worker with key rotation
 - [x] Separate API keys into gitignored `config.js`
+- [x] Record and attach `docs/demo.gif` & screenshots
 - [ ] Options popup page for configuring API keys & model name via `chrome.storage`
-- [ ] Record and attach `docs/demo.gif` & screenshots
 - [ ] Customizable hotkeys and card display duration
 - [ ] Better multi-language and math equation formatting support
 

@@ -35,20 +35,19 @@
 
 ## 🎬 Demo
 
-<!-- Thay placeholder này bằng ảnh chụp màn hình hoặc GIF tại docs/demo.gif sau khi quay -->
-> **Bản xem trước demo sẽ được cập nhật sớm.** Sau khi quay màn hình, bạn có thể lưu vào `docs/demo.gif` và nhúng như sau:
->
-> ```markdown
-> ![Demo](./docs/demo.gif)
-> ```
+Chạy demo nhanh: trả lời đúng **5/5** câu đã làm (đề mẫu có 24 câu, làm nhanh 5 câu trong 2 phút 53 giây để minh hoạ tốc độ và độ chính xác).
 
-### Định dạng kết quả mẫu
+![Demo GIF](./docs/demo.gif)
 
-Prompt được cấu hình để Gemini trả về một dòng ngắn gọn ngay trên Floating Pill:
+### Ảnh chụp màn hình
 
-```text
-B | O(n log n)
-```
+| Câu 1 — `A \| TT chỉ cần vừa đủ không thừa không thiếu` | Câu 2 — `B \| Đúng` |
+| :---: | :---: |
+| ![Câu 1](./docs/demo-q1.png) | ![Câu 2](./docs/demo-q2.png) |
+
+| Câu 3 — `C \| TPS` | Kết quả — Đúng `5/5` câu đã làm |
+| :---: | :---: |
+| ![Câu 3](./docs/demo-q3.png) | ![Kết quả](./docs/demo-result.png) |
 
 ---
 
@@ -95,6 +94,12 @@ flowchart LR
 
 ```text
 Quiz_Auto_Answer/
+├── docs/                 # GIF demo và ảnh chụp màn hình
+│   ├── demo.gif
+│   ├── demo-q1.png
+│   ├── demo-q2.png
+│   ├── demo-q3.png
+│   └── demo-result.png
 ├── manifest.json         # Cấu hình Chrome Extension Manifest V3
 ├── preload_main.js       # Script MAIN world (chạy từ document_start)
 ├── content_isolated.js   # Script ISOLATED world (UI widget + đọc DOM)
@@ -164,8 +169,8 @@ self.APP_CONFIG = {
 - [x] Tự động tìm câu hỏi & các lựa chọn gần giữa viewport
 - [x] Service worker gọi Gemini (multimodal & text-only) kèm xoay vòng API key
 - [x] Tách API key ra `config.js` (đã gitignore)
+- [x] Quay và đính kèm `docs/demo.gif` cùng ảnh chụp màn hình
 - [ ] Trang cài đặt (Options Popup) lưu API key & model bằng `chrome.storage`
-- [ ] Quay và đính kèm `docs/demo.gif` cùng ảnh chụp màn hình
 - [ ] Cho phép tuỳ chỉnh phím tắt và thời gian hiển thị thẻ nổi
 - [ ] Cải thiện hỗ trợ đa ngôn ngữ và công thức toán học
 
