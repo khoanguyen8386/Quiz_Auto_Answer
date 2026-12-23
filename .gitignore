@@ -1,0 +1,18 @@
+# Local API configuration (contains private API keys)
+config.js
+.env
+.env.*
+*.local
+
+# Extension packaging artifacts
+*.crx
+*.pem
+*.zip
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
